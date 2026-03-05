@@ -1,0 +1,530 @@
+[0.000000] (-) TimerEvent: {}
+[0.000515] (unitree_lidar_ros2) JobQueued: {'identifier': 'unitree_lidar_ros2', 'dependencies': OrderedDict()}
+[0.001047] (unitree_lidar_ros2) JobStarted: {'identifier': 'unitree_lidar_ros2'}
+[0.022528] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'cmake'}
+[0.025479] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '/home/kayra/Desktop/L2-SLAM/l2_ws/src/unitree_lidar_ros2', '-DCMAKE_INSTALL_PREFIX=/home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2'], 'cwd': '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/kayra'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('USER', 'kayra'), ('SSH_CLIENT', '10.0.10.151 40834 22'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.69'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/kayra'), ('OLDPWD', '/home/kayra/Desktop/L2-SLAM'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('NVM_BIN', '/home/kayra/.nvm/versions/node/v24.14.0/bin'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-cf15ffa5-37e5-445f-917a-9cc312c1489f.sock'), ('NVM_INC', '/home/kayra/.nvm/versions/node/v24.14.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('NVM_DIR', '/home/kayra/.nvm'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'kayra'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/home/kayra/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '3'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('VSCODE_CLI_REQUIRE_TOKEN', '54015ec4-566e-4009-9d7f-150200c08bb8'), ('ROS_LOCALHOST_ONLY', '0'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/bin/remote-cli:/home/kayra/.local/bin:/home/kayra/.nvm/versions/node/v24.14.0/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/kayra/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('VSCODE_AGENT_FOLDER', '/home/kayra/.vscode-server'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('PWD', '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.0.10.151 40834 10.0.10.38 22'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/kayra/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.087907] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099403] (-) TimerEvent: {}
+[0.199712] (-) TimerEvent: {}
+[0.300077] (-) TimerEvent: {}
+[0.368708] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.400243] (-) TimerEvent: {}
+[0.400982] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.484948] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.491860] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.500315] (-) TimerEvent: {}
+[0.508182] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.532491] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.564296] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600484] (-) TimerEvent: {}
+[0.645465] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.649760] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700606] (-) TimerEvent: {}
+[0.800932] (-) TimerEvent: {}
+[0.861722] (unitree_lidar_ros2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.901031] (-) TimerEvent: {}
+[0.980778] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.001133] (-) TimerEvent: {}
+[1.009206] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[1.101278] (-) TimerEvent: {}
+[1.132806] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.201467] (-) TimerEvent: {}
+[1.204590] (unitree_lidar_ros2) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)\n'}
+[1.301637] (-) TimerEvent: {}
+[1.402043] (-) TimerEvent: {}
+[1.502462] (-) TimerEvent: {}
+[1.602908] (-) TimerEvent: {}
+[1.703352] (-) TimerEvent: {}
+[1.803772] (-) TimerEvent: {}
+[1.904192] (-) TimerEvent: {}
+[2.004652] (-) TimerEvent: {}
+[2.012883] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.024111] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.104821] (-) TimerEvent: {}
+[2.205232] (-) TimerEvent: {}
+[2.305649] (-) TimerEvent: {}
+[2.318055] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.329341] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.340645] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.405808] (-) TimerEvent: {}
+[2.506224] (-) TimerEvent: {}
+[2.606659] (-) TimerEvent: {}
+[2.619764] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[2.706834] (-) TimerEvent: {}
+[2.807255] (-) TimerEvent: {}
+[2.907668] (-) TimerEvent: {}
+[2.910301] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[3.007842] (-) TimerEvent: {}
+[3.108257] (-) TimerEvent: {}
+[3.208694] (-) TimerEvent: {}
+[3.210142] (unitree_lidar_ros2) StderrLine: {'line': b'CMake Warning (dev) at CMakeLists.txt:23 (find_package):\n'}
+[3.210635] (unitree_lidar_ros2) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[3.210828] (unitree_lidar_ros2) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[3.210992] (unitree_lidar_ros2) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[3.211144] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[3.211289] (unitree_lidar_ros2) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[3.211432] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[3.211571] (unitree_lidar_ros2) StderrLine: {'line': b'    /usr\n'}
+[3.211707] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[3.211843] (unitree_lidar_ros2) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[3.211979] (unitree_lidar_ros2) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[3.212114] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[3.225148] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[3.308856] (-) TimerEvent: {}
+[3.409239] (-) TimerEvent: {}
+[3.509653] (-) TimerEvent: {}
+[3.581982] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.609812] (-) TimerEvent: {}
+[3.710190] (-) TimerEvent: {}
+[3.742841] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Generating done\n'}
+[3.772087] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Build files have been written to: /home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2\n'}
+[3.810367] (-) TimerEvent: {}
+[3.814144] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[3.816030] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'build'}
+[3.818926] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2', '--', '-j6', '-l6'], 'cwd': '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/kayra'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('USER', 'kayra'), ('SSH_CLIENT', '10.0.10.151 40834 22'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.69'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/kayra'), ('OLDPWD', '/home/kayra/Desktop/L2-SLAM'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('NVM_BIN', '/home/kayra/.nvm/versions/node/v24.14.0/bin'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-cf15ffa5-37e5-445f-917a-9cc312c1489f.sock'), ('NVM_INC', '/home/kayra/.nvm/versions/node/v24.14.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('NVM_DIR', '/home/kayra/.nvm'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'kayra'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/home/kayra/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '3'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('VSCODE_CLI_REQUIRE_TOKEN', '54015ec4-566e-4009-9d7f-150200c08bb8'), ('ROS_LOCALHOST_ONLY', '0'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/bin/remote-cli:/home/kayra/.local/bin:/home/kayra/.nvm/versions/node/v24.14.0/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/kayra/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('VSCODE_AGENT_FOLDER', '/home/kayra/.vscode-server'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('PWD', '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.0.10.151 40834 10.0.10.38 22'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/kayra/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.910523] (-) TimerEvent: {}
+[3.935163] (unitree_lidar_ros2) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target unitree_lidar_ros2_node\n'}
+[4.010703] (-) TimerEvent: {}
+[4.111127] (-) TimerEvent: {}
+[4.211525] (-) TimerEvent: {}
+[4.311970] (-) TimerEvent: {}
+[4.412335] (-) TimerEvent: {}
+[4.512704] (-) TimerEvent: {}
+[4.612955] (-) TimerEvent: {}
+[4.713196] (-) TimerEvent: {}
+[4.813458] (-) TimerEvent: {}
+[4.913749] (-) TimerEvent: {}
+[5.013991] (-) TimerEvent: {}
+[5.114255] (-) TimerEvent: {}
+[5.214591] (-) TimerEvent: {}
+[5.314923] (-) TimerEvent: {}
+[5.415231] (-) TimerEvent: {}
+[5.515532] (-) TimerEvent: {}
+[5.615850] (-) TimerEvent: {}
+[5.716182] (-) TimerEvent: {}
+[5.816497] (-) TimerEvent: {}
+[5.876047] (unitree_lidar_ros2) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/unitree_lidar_ros2_node.dir/src/unitree_lidar_ros2_node.cpp.o\n'}
+[5.916638] (-) TimerEvent: {}
+[6.016936] (-) TimerEvent: {}
+[6.117231] (-) TimerEvent: {}
+[6.217562] (-) TimerEvent: {}
+[6.317863] (-) TimerEvent: {}
+[6.418129] (-) TimerEvent: {}
+[6.518468] (-) TimerEvent: {}
+[6.618815] (-) TimerEvent: {}
+[6.719186] (-) TimerEvent: {}
+[6.819534] (-) TimerEvent: {}
+[6.919891] (-) TimerEvent: {}
+[7.020197] (-) TimerEvent: {}
+[7.120586] (-) TimerEvent: {}
+[7.220954] (-) TimerEvent: {}
+[7.321338] (-) TimerEvent: {}
+[7.421743] (-) TimerEvent: {}
+[7.522179] (-) TimerEvent: {}
+[7.622607] (-) TimerEvent: {}
+[7.723050] (-) TimerEvent: {}
+[7.823484] (-) TimerEvent: {}
+[7.923906] (-) TimerEvent: {}
+[8.024315] (-) TimerEvent: {}
+[8.124769] (-) TimerEvent: {}
+[8.225150] (-) TimerEvent: {}
+[8.325567] (-) TimerEvent: {}
+[8.425979] (-) TimerEvent: {}
+[8.526369] (-) TimerEvent: {}
+[8.626779] (-) TimerEvent: {}
+[8.727179] (-) TimerEvent: {}
+[8.827574] (-) TimerEvent: {}
+[8.927998] (-) TimerEvent: {}
+[9.028399] (-) TimerEvent: {}
+[9.128703] (-) TimerEvent: {}
+[9.229004] (-) TimerEvent: {}
+[9.329364] (-) TimerEvent: {}
+[9.429753] (-) TimerEvent: {}
+[9.530128] (-) TimerEvent: {}
+[9.630499] (-) TimerEvent: {}
+[9.730867] (-) TimerEvent: {}
+[9.831238] (-) TimerEvent: {}
+[9.931618] (-) TimerEvent: {}
+[10.031995] (-) TimerEvent: {}
+[10.132359] (-) TimerEvent: {}
+[10.232762] (-) TimerEvent: {}
+[10.333138] (-) TimerEvent: {}
+[10.433513] (-) TimerEvent: {}
+[10.533881] (-) TimerEvent: {}
+[10.634251] (-) TimerEvent: {}
+[10.734659] (-) TimerEvent: {}
+[10.835046] (-) TimerEvent: {}
+[10.935455] (-) TimerEvent: {}
+[11.035861] (-) TimerEvent: {}
+[11.136270] (-) TimerEvent: {}
+[11.236731] (-) TimerEvent: {}
+[11.337101] (-) TimerEvent: {}
+[11.437433] (-) TimerEvent: {}
+[11.537814] (-) TimerEvent: {}
+[11.638197] (-) TimerEvent: {}
+[11.738558] (-) TimerEvent: {}
+[11.838892] (-) TimerEvent: {}
+[11.939302] (-) TimerEvent: {}
+[12.039712] (-) TimerEvent: {}
+[12.140115] (-) TimerEvent: {}
+[12.240528] (-) TimerEvent: {}
+[12.340924] (-) TimerEvent: {}
+[12.441329] (-) TimerEvent: {}
+[12.541743] (-) TimerEvent: {}
+[12.642159] (-) TimerEvent: {}
+[12.742566] (-) TimerEvent: {}
+[12.842984] (-) TimerEvent: {}
+[12.943395] (-) TimerEvent: {}
+[13.043814] (-) TimerEvent: {}
+[13.144245] (-) TimerEvent: {}
+[13.244697] (-) TimerEvent: {}
+[13.345102] (-) TimerEvent: {}
+[13.445521] (-) TimerEvent: {}
+[13.545933] (-) TimerEvent: {}
+[13.646342] (-) TimerEvent: {}
+[13.746747] (-) TimerEvent: {}
+[13.847145] (-) TimerEvent: {}
+[13.947541] (-) TimerEvent: {}
+[14.047937] (-) TimerEvent: {}
+[14.148335] (-) TimerEvent: {}
+[14.248753] (-) TimerEvent: {}
+[14.349144] (-) TimerEvent: {}
+[14.449551] (-) TimerEvent: {}
+[14.549963] (-) TimerEvent: {}
+[14.650385] (-) TimerEvent: {}
+[14.750814] (-) TimerEvent: {}
+[14.851224] (-) TimerEvent: {}
+[14.951636] (-) TimerEvent: {}
+[15.052050] (-) TimerEvent: {}
+[15.152492] (-) TimerEvent: {}
+[15.252899] (-) TimerEvent: {}
+[15.353296] (-) TimerEvent: {}
+[15.453692] (-) TimerEvent: {}
+[15.554093] (-) TimerEvent: {}
+[15.654544] (-) TimerEvent: {}
+[15.754955] (-) TimerEvent: {}
+[15.855385] (-) TimerEvent: {}
+[15.955806] (-) TimerEvent: {}
+[16.056236] (-) TimerEvent: {}
+[16.156706] (-) TimerEvent: {}
+[16.257130] (-) TimerEvent: {}
+[16.357551] (-) TimerEvent: {}
+[16.457977] (-) TimerEvent: {}
+[16.558407] (-) TimerEvent: {}
+[16.658829] (-) TimerEvent: {}
+[16.759247] (-) TimerEvent: {}
+[16.859659] (-) TimerEvent: {}
+[16.960070] (-) TimerEvent: {}
+[17.060513] (-) TimerEvent: {}
+[17.160932] (-) TimerEvent: {}
+[17.261362] (-) TimerEvent: {}
+[17.361779] (-) TimerEvent: {}
+[17.462195] (-) TimerEvent: {}
+[17.562611] (-) TimerEvent: {}
+[17.663036] (-) TimerEvent: {}
+[17.763445] (-) TimerEvent: {}
+[17.863865] (-) TimerEvent: {}
+[17.964304] (-) TimerEvent: {}
+[18.064751] (-) TimerEvent: {}
+[18.165171] (-) TimerEvent: {}
+[18.265682] (-) TimerEvent: {}
+[18.366182] (-) TimerEvent: {}
+[18.466595] (-) TimerEvent: {}
+[18.567029] (-) TimerEvent: {}
+[18.667459] (-) TimerEvent: {}
+[18.767885] (-) TimerEvent: {}
+[18.868312] (-) TimerEvent: {}
+[18.968767] (-) TimerEvent: {}
+[19.069194] (-) TimerEvent: {}
+[19.169618] (-) TimerEvent: {}
+[19.270044] (-) TimerEvent: {}
+[19.370466] (-) TimerEvent: {}
+[19.470887] (-) TimerEvent: {}
+[19.571317] (-) TimerEvent: {}
+[19.671743] (-) TimerEvent: {}
+[19.772179] (-) TimerEvent: {}
+[19.872651] (-) TimerEvent: {}
+[19.973080] (-) TimerEvent: {}
+[20.073514] (-) TimerEvent: {}
+[20.173941] (-) TimerEvent: {}
+[20.274367] (-) TimerEvent: {}
+[20.374797] (-) TimerEvent: {}
+[20.475222] (-) TimerEvent: {}
+[20.575674] (-) TimerEvent: {}
+[20.676114] (-) TimerEvent: {}
+[20.776544] (-) TimerEvent: {}
+[20.876974] (-) TimerEvent: {}
+[20.977396] (-) TimerEvent: {}
+[21.077839] (-) TimerEvent: {}
+[21.178270] (-) TimerEvent: {}
+[21.278699] (-) TimerEvent: {}
+[21.379118] (-) TimerEvent: {}
+[21.479552] (-) TimerEvent: {}
+[21.580029] (-) TimerEvent: {}
+[21.680506] (-) TimerEvent: {}
+[21.780937] (-) TimerEvent: {}
+[21.881362] (-) TimerEvent: {}
+[21.981819] (-) TimerEvent: {}
+[22.082254] (-) TimerEvent: {}
+[22.182682] (-) TimerEvent: {}
+[22.283105] (-) TimerEvent: {}
+[22.383525] (-) TimerEvent: {}
+[22.483953] (-) TimerEvent: {}
+[22.584404] (-) TimerEvent: {}
+[22.684830] (-) TimerEvent: {}
+[22.785261] (-) TimerEvent: {}
+[22.885685] (-) TimerEvent: {}
+[22.986113] (-) TimerEvent: {}
+[23.086539] (-) TimerEvent: {}
+[23.186967] (-) TimerEvent: {}
+[23.287397] (-) TimerEvent: {}
+[23.387878] (-) TimerEvent: {}
+[23.488305] (-) TimerEvent: {}
+[23.588772] (-) TimerEvent: {}
+[23.689210] (-) TimerEvent: {}
+[23.789654] (-) TimerEvent: {}
+[23.890097] (-) TimerEvent: {}
+[23.990531] (-) TimerEvent: {}
+[24.090964] (-) TimerEvent: {}
+[24.191398] (-) TimerEvent: {}
+[24.291826] (-) TimerEvent: {}
+[24.392243] (-) TimerEvent: {}
+[24.492682] (-) TimerEvent: {}
+[24.593101] (-) TimerEvent: {}
+[24.693532] (-) TimerEvent: {}
+[24.793968] (-) TimerEvent: {}
+[24.894394] (-) TimerEvent: {}
+[24.994825] (-) TimerEvent: {}
+[25.095260] (-) TimerEvent: {}
+[25.195720] (-) TimerEvent: {}
+[25.296144] (-) TimerEvent: {}
+[25.396566] (-) TimerEvent: {}
+[25.496996] (-) TimerEvent: {}
+[25.597427] (-) TimerEvent: {}
+[25.697871] (-) TimerEvent: {}
+[25.798301] (-) TimerEvent: {}
+[25.898734] (-) TimerEvent: {}
+[25.999167] (-) TimerEvent: {}
+[26.099591] (-) TimerEvent: {}
+[26.200027] (-) TimerEvent: {}
+[26.300471] (-) TimerEvent: {}
+[26.400887] (-) TimerEvent: {}
+[26.501321] (-) TimerEvent: {}
+[26.601770] (-) TimerEvent: {}
+[26.702215] (-) TimerEvent: {}
+[26.802663] (-) TimerEvent: {}
+[26.903114] (-) TimerEvent: {}
+[27.003560] (-) TimerEvent: {}
+[27.104011] (-) TimerEvent: {}
+[27.204467] (-) TimerEvent: {}
+[27.304918] (-) TimerEvent: {}
+[27.405349] (-) TimerEvent: {}
+[27.505792] (-) TimerEvent: {}
+[27.606240] (-) TimerEvent: {}
+[27.706671] (-) TimerEvent: {}
+[27.807100] (-) TimerEvent: {}
+[27.907533] (-) TimerEvent: {}
+[28.007967] (-) TimerEvent: {}
+[28.108419] (-) TimerEvent: {}
+[28.208831] (-) TimerEvent: {}
+[28.309256] (-) TimerEvent: {}
+[28.409687] (-) TimerEvent: {}
+[28.510124] (-) TimerEvent: {}
+[28.610550] (-) TimerEvent: {}
+[28.710976] (-) TimerEvent: {}
+[28.811398] (-) TimerEvent: {}
+[28.911832] (-) TimerEvent: {}
+[29.012274] (-) TimerEvent: {}
+[29.112745] (-) TimerEvent: {}
+[29.213197] (-) TimerEvent: {}
+[29.313627] (-) TimerEvent: {}
+[29.414066] (-) TimerEvent: {}
+[29.514513] (-) TimerEvent: {}
+[29.614957] (-) TimerEvent: {}
+[29.715405] (-) TimerEvent: {}
+[29.815854] (-) TimerEvent: {}
+[29.916304] (-) TimerEvent: {}
+[30.017222] (<colcon_parallel_executor.executor.parallel.ParallelExecutorExtension object at 0xffffa3e43fd0>) ParallelStatus: {'processing': ('unitree_lidar_ros2',)}
+[30.017427] (-) TimerEvent: {}
+[30.117698] (-) TimerEvent: {}
+[30.218129] (-) TimerEvent: {}
+[30.318579] (-) TimerEvent: {}
+[30.419020] (-) TimerEvent: {}
+[30.519449] (-) TimerEvent: {}
+[30.619873] (-) TimerEvent: {}
+[30.720299] (-) TimerEvent: {}
+[30.820754] (-) TimerEvent: {}
+[30.921183] (-) TimerEvent: {}
+[31.021598] (-) TimerEvent: {}
+[31.122014] (-) TimerEvent: {}
+[31.222441] (-) TimerEvent: {}
+[31.322868] (-) TimerEvent: {}
+[31.423294] (-) TimerEvent: {}
+[31.523723] (-) TimerEvent: {}
+[31.624152] (-) TimerEvent: {}
+[31.724847] (-) TimerEvent: {}
+[31.825489] (-) TimerEvent: {}
+[31.925931] (-) TimerEvent: {}
+[32.026372] (-) TimerEvent: {}
+[32.126816] (-) TimerEvent: {}
+[32.227253] (-) TimerEvent: {}
+[32.327698] (-) TimerEvent: {}
+[32.428135] (-) TimerEvent: {}
+[32.528579] (-) TimerEvent: {}
+[32.629018] (-) TimerEvent: {}
+[32.729451] (-) TimerEvent: {}
+[32.829888] (-) TimerEvent: {}
+[32.930324] (-) TimerEvent: {}
+[33.030755] (-) TimerEvent: {}
+[33.131192] (-) TimerEvent: {}
+[33.231618] (-) TimerEvent: {}
+[33.332061] (-) TimerEvent: {}
+[33.432501] (-) TimerEvent: {}
+[33.532976] (-) TimerEvent: {}
+[33.633415] (-) TimerEvent: {}
+[33.733865] (-) TimerEvent: {}
+[33.834306] (-) TimerEvent: {}
+[33.934741] (-) TimerEvent: {}
+[34.035177] (-) TimerEvent: {}
+[34.135610] (-) TimerEvent: {}
+[34.236047] (-) TimerEvent: {}
+[34.336497] (-) TimerEvent: {}
+[34.436932] (-) TimerEvent: {}
+[34.537363] (-) TimerEvent: {}
+[34.637788] (-) TimerEvent: {}
+[34.738213] (-) TimerEvent: {}
+[34.838650] (-) TimerEvent: {}
+[34.939080] (-) TimerEvent: {}
+[35.039514] (-) TimerEvent: {}
+[35.139939] (-) TimerEvent: {}
+[35.240381] (-) TimerEvent: {}
+[35.340813] (-) TimerEvent: {}
+[35.441240] (-) TimerEvent: {}
+[35.541662] (-) TimerEvent: {}
+[35.642101] (-) TimerEvent: {}
+[35.742535] (-) TimerEvent: {}
+[35.842963] (-) TimerEvent: {}
+[35.943395] (-) TimerEvent: {}
+[36.043826] (-) TimerEvent: {}
+[36.144514] (-) TimerEvent: {}
+[36.244950] (-) TimerEvent: {}
+[36.345368] (-) TimerEvent: {}
+[36.445803] (-) TimerEvent: {}
+[36.546241] (-) TimerEvent: {}
+[36.646676] (-) TimerEvent: {}
+[36.747110] (-) TimerEvent: {}
+[36.847548] (-) TimerEvent: {}
+[36.947979] (-) TimerEvent: {}
+[37.048432] (-) TimerEvent: {}
+[37.148877] (-) TimerEvent: {}
+[37.249312] (-) TimerEvent: {}
+[37.349749] (-) TimerEvent: {}
+[37.450181] (-) TimerEvent: {}
+[37.550612] (-) TimerEvent: {}
+[37.651039] (-) TimerEvent: {}
+[37.751469] (-) TimerEvent: {}
+[37.851896] (-) TimerEvent: {}
+[37.952367] (-) TimerEvent: {}
+[38.052814] (-) TimerEvent: {}
+[38.153234] (-) TimerEvent: {}
+[38.253653] (-) TimerEvent: {}
+[38.354070] (-) TimerEvent: {}
+[38.454490] (-) TimerEvent: {}
+[38.554950] (-) TimerEvent: {}
+[38.655384] (-) TimerEvent: {}
+[38.755818] (-) TimerEvent: {}
+[38.856243] (-) TimerEvent: {}
+[38.956710] (-) TimerEvent: {}
+[39.057106] (-) TimerEvent: {}
+[39.157505] (-) TimerEvent: {}
+[39.257915] (-) TimerEvent: {}
+[39.358307] (-) TimerEvent: {}
+[39.458698] (-) TimerEvent: {}
+[39.559096] (-) TimerEvent: {}
+[39.659500] (-) TimerEvent: {}
+[39.759916] (-) TimerEvent: {}
+[39.860314] (-) TimerEvent: {}
+[39.960748] (-) TimerEvent: {}
+[40.061160] (-) TimerEvent: {}
+[40.161574] (-) TimerEvent: {}
+[40.261978] (-) TimerEvent: {}
+[40.362387] (-) TimerEvent: {}
+[40.462796] (-) TimerEvent: {}
+[40.563204] (-) TimerEvent: {}
+[40.663613] (-) TimerEvent: {}
+[40.764023] (-) TimerEvent: {}
+[40.864471] (-) TimerEvent: {}
+[40.964874] (-) TimerEvent: {}
+[41.065284] (-) TimerEvent: {}
+[41.165691] (-) TimerEvent: {}
+[41.266104] (-) TimerEvent: {}
+[41.366511] (-) TimerEvent: {}
+[41.466932] (-) TimerEvent: {}
+[41.567352] (-) TimerEvent: {}
+[41.667775] (-) TimerEvent: {}
+[41.768192] (-) TimerEvent: {}
+[41.868592] (-) TimerEvent: {}
+[41.968993] (-) TimerEvent: {}
+[42.069390] (-) TimerEvent: {}
+[42.169788] (-) TimerEvent: {}
+[42.270179] (-) TimerEvent: {}
+[42.370581] (-) TimerEvent: {}
+[42.470985] (-) TimerEvent: {}
+[42.571382] (-) TimerEvent: {}
+[42.671795] (-) TimerEvent: {}
+[42.772201] (-) TimerEvent: {}
+[42.872643] (-) TimerEvent: {}
+[42.973061] (-) TimerEvent: {}
+[43.073475] (-) TimerEvent: {}
+[43.173888] (-) TimerEvent: {}
+[43.274307] (-) TimerEvent: {}
+[43.374750] (-) TimerEvent: {}
+[43.475179] (-) TimerEvent: {}
+[43.527122] (unitree_lidar_ros2) StdoutLine: {'line': b'[100%] Linking CXX executable unitree_lidar_ros2_node\n'}
+[43.575359] (-) TimerEvent: {}
+[43.675784] (-) TimerEvent: {}
+[43.776220] (-) TimerEvent: {}
+[43.876761] (-) TimerEvent: {}
+[43.977202] (-) TimerEvent: {}
+[44.077638] (-) TimerEvent: {}
+[44.178079] (-) TimerEvent: {}
+[44.278534] (-) TimerEvent: {}
+[44.378979] (-) TimerEvent: {}
+[44.479421] (-) TimerEvent: {}
+[44.579797] (-) TimerEvent: {}
+[44.680121] (-) TimerEvent: {}
+[44.780481] (-) TimerEvent: {}
+[44.880824] (-) TimerEvent: {}
+[44.981195] (-) TimerEvent: {}
+[45.081612] (-) TimerEvent: {}
+[45.182036] (-) TimerEvent: {}
+[45.282468] (-) TimerEvent: {}
+[45.382901] (-) TimerEvent: {}
+[45.408900] (unitree_lidar_ros2) StdoutLine: {'line': b'[100%] Built target unitree_lidar_ros2_node\n'}
+[45.430653] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[45.433122] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'install'}
+[45.451094] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2'], 'cwd': '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/kayra'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('USER', 'kayra'), ('SSH_CLIENT', '10.0.10.151 40834 22'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.69'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/kayra'), ('OLDPWD', '/home/kayra/Desktop/L2-SLAM'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('NVM_BIN', '/home/kayra/.nvm/versions/node/v24.14.0/bin'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-cf15ffa5-37e5-445f-917a-9cc312c1489f.sock'), ('NVM_INC', '/home/kayra/.nvm/versions/node/v24.14.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('SSL_CERT_FILE', '/usr/lib/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('NVM_DIR', '/home/kayra/.nvm'), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'kayra'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/home/kayra/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('XDG_SESSION_ID', '3'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('VSCODE_CLI_REQUIRE_TOKEN', '54015ec4-566e-4009-9d7f-150200c08bb8'), ('ROS_LOCALHOST_ONLY', '0'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/home/kayra/.vscode-server/cli/servers/Stable-072586267e68ece9a47aa43f8c108e0dcbf44622/server/bin/remote-cli:/home/kayra/.local/bin:/home/kayra/.nvm/versions/node/v24.14.0/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/kayra/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('VSCODE_AGENT_FOLDER', '/home/kayra/.vscode-server'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('SSL_CERT_DIR', '/usr/lib/ssl/certs'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('PWD', '/home/kayra/Desktop/L2-SLAM/l2_ws/build/unitree_lidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.0.10.151 40834 10.0.10.38 22'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/gnome:/home/kayra/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[45.469215] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[45.470142] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[45.470798] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node\n'}
+[45.471186] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/view.rviz\n'}
+[45.471471] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/launch.py\n'}
+[45.471851] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/package_run_dependencies/unitree_lidar_ros2\n'}
+[45.472222] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/parent_prefix_path/unitree_lidar_ros2\n'}
+[45.472609] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.sh\n'}
+[45.472945] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.dsv\n'}
+[45.473269] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.sh\n'}
+[45.473591] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.dsv\n'}
+[45.473912] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.bash\n'}
+[45.474234] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.sh\n'}
+[45.474560] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.zsh\n'}
+[45.474874] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.dsv\n'}
+[45.475143] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv\n'}
+[45.483016] (-) TimerEvent: {}
+[45.493170] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/packages/unitree_lidar_ros2\n'}
+[45.493777] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config.cmake\n'}
+[45.494086] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config-version.cmake\n'}
+[45.494262] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/kayra/Desktop/L2-SLAM/l2_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.xml\n'}
+[45.497106] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[45.557393] (unitree_lidar_ros2) JobEnded: {'identifier': 'unitree_lidar_ros2', 'rc': 0}
+[45.559034] (-) EventReactorShutdown: {}
